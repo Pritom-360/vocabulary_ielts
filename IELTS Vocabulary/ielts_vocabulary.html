@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Mastery | Active Recall Vocabulary</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #4f46e5; /* Modern Indigo */
+            --secondary: #ec4899; /* Pink for Active Recall highlight */
+            --whatsapp: #25d366;
+            --text-dark: #111827;
+            --text-light: #4b5563;
+            --bg: #f9fafb;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Flexbox Utility Classes */
+        .flex { display: flex; }
+        .flex-col { flex-direction: column; }
+        .items-center { align-items: center; }
+        .justify-center { justify-content: center; }
+        .justify-between { justify-content: space-between; }
+        .gap-1 { gap: 1rem; }
+        .gap-2 { gap: 2rem; }
+        .text-center { text-align: center; }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            padding: 15px 0;
+            border-bottom: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.4rem;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 60px 0 40px;
+            background: linear-gradient(135deg, #e0e7ff 0%, #f9fafb 100%);
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero span.highlight {
+            color: var(--primary);
+        }
+
+        /* Product Card */
+        .card {
+            background: var(--white);
+            border-radius: 24px;
+            padding: 40px;
+            margin-top: -60px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e5e7eb;
+        }
+
+        .price-badge {
+            background: var(--primary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Active Recall Feature Section */
+        .feature-box {
+            background: #fff1f2;
+            border: 2px dashed var(--secondary);
+            padding: 20px;
+            border-radius: 16px;
+            margin: 25px 0;
+        }
+
+        .feature-box h3 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Button */
+        .btn-wa {
+            background: var(--whatsapp);
+            color: white;
+            text-decoration: none;
+            padding: 20px 40px;
+            border-radius: 16px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-wa:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 15px -3px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Benefits List */
+        .benefits {
+            text-align: left;
+            margin: 30px 0;
+            list-style: none;
+        }
+
+        .benefits li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+        }
+
+        .benefits i {
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 600px) {
+            .hero { padding: 40px 0 80px; }
+            .card { padding: 30px 20px; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container flex justify-between items-center">
+            <a href="#" class="logo">IELTS<span style="color:var(--text-dark)">Boost</span></a>
+            <div style="background:var(--bg); padding:5px 12px; border-radius:8px; font-size:0.8rem; font-weight:700;">LIFETIME ACCESS</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero text-center">
+            <div class="container flex flex-col items-center">
+                <h1>Stop Forgetting <br><span class="highlight">IELTS Vocabulary</span></h1>
+                <p style="color:var(--text-light); max-width:500px;">Master 500+ Band 7.5+ words using the world's most effective scientific memory technique.</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card flex flex-col items-center">
+                <div class="price-badge">Only 50 BDT</div>
+                
+                <h2 class="text-center">Ultimate IELTS Vocabulary Pack</h2>
+                
+                <ul class="benefits">
+                    <li><i class="fas fa-check-circle"></i> Hand-picked Academic & General Words</li>
+                    <li><i class="fas fa-check-circle"></i> Synonyms & Real Exam Contexts</li>
+                    <li><i class="fas fa-check-circle"></i> Pronunciation Audio Guides Included</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Lifetime Updates</strong> - Pay once, use forever</li>
+                </ul>
+
+                <div class="feature-box">
+                    <h3><i class="fas fa-brain"></i> Exclusive: Active Recall System</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-dark);">Our built-in system forces your brain to retrieve words instead of just reading them. This scientifically guarantees that you will <strong>never forget</strong> a word during your Speaking or Writing test.</p>
+                </div>
+
+                <!-- WhatsApp Integration -->
+                <a href="https://wa.me/8801737697736?text=Hello!%20I%20want%20to%20get%20the%20IELTS%20Vocabulary%20Lifetime%20Pack%20for%2050%20BDT." class="btn-wa justify-center" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Buy via WhatsApp
+                </a>
+
+                <p style="margin-top: 20px; font-size: 0.8rem; font-weight: 600; color: var(--text-light);">
+                    <i class="fas fa-lock"></i> Secure & Instant Delivery
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <div class="container flex flex-col gap-1">
+            <p><strong>Contact Support:</strong> 01737697736</p>
+            <p>&copy; 2024 IELTS Boost Materials. Simple. Lightweight. Effective.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
